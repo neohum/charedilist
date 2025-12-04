@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "크롬북 인터넷 사용 기록 서비스",
+  "version": "1.0",
+  "icons": {
+    "16": "icon16.svg",
+    "32": "icon32.svg",
+    "48": "icon48.svg",
+    "128": "icon128.svg"
+  },
+  "permissions": ["history", "storage", "activeTab", "alarms"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

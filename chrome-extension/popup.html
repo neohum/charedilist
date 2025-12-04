@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>인터넷 사용 기록 서비스</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-header">
+    <img src="icon128.png" alt="icon" class="popup-icon">
+    <span class="popup-title">인터넷 사용 기록 서비스</span>
+  </div>
+  <div class="popup-card">
+    <div class="popup-fields">
+      <label for="school">학교명</label>
+      <input type="text" id="school" placeholder="학교명">
+      <label for="grade">학년</label>
+      <input type="text" id="grade" placeholder="학년">
+      <label for="class">반</label>
+      <input type="text" id="class" placeholder="반">
+      <label for="number">번호</label>
+      <input type="text" id="number" placeholder="번호">
+      <label for="name">이름</label>
+      <input type="text" id="name" placeholder="이름">
+      <label for="code">인증코드</label>
+      <input type="text" id="code" placeholder="직접 입력">
+    </div>
+    <button id="saveCode" class="main-btn">💾 저장하고 서비스 시작하기</button>
+    <div id="status" class="status-msg"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internet Usage Viewer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>크롬 브라우져 인터넷 사용 기록 조회</h1>
+  <div style="padding: 16px;">
+    <label for="code">Access Code:</label>
+    <input type="text" id="code">
+    <button id="loadStudents">Load Students</button>
+    <button id="monitorBtn" style="margin-left:12px;background:#FFC107;color:#222;">실시간 현황</button>
+    <ul id="studentList"></ul>
+    <div id="monitorPanel" style="display:none;margin-top:24px;background:#fff;border-radius:8px;padding:16px;box-shadow:0 2px 8px rgba(25,118,210,0.08);">
+      <h2 style="color:#1976D2;">실시간 인터넷 사용 현황</h2>
+      <ul id="monitorList"></ul>
+    </div>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
